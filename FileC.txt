@@ -1,3 +1,4 @@
 FileC looks wonderful as is
 
 lets make a change to test some other merge
+change made to FileC in main branch to test squash merge
