@@ -3,3 +3,7 @@ File B is even more wonderful
 
 
 making a change now to test this change push to remote origin
+
+
+
+lets make change here to FileB and earlier we made change to File C in FeatureA branch
